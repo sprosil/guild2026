@@ -44,6 +44,5 @@ spark.sql(f"DROP SCHEMA IF EXISTS {CATALOG}.{SCHEMA} CASCADE")
 ```
 
 ## Author
-Sofia Prosiliakou
 
 Sofia Prosiliakou, Satori Analytics
