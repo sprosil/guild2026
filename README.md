@@ -1,6 +1,6 @@
 # Real-World Streaming: Checkpoints, Late Data & Idempotent Writes
 
-A hands-on Databricks notebook that walks through the parts of Structured Streaming that matter in production: incremental ingestion, data quality, late data and safe writes. It is designed as a **25-minute live demo**, runs entirely on **serverless compute** and generates its own synthetic data.
+A hands-on Databricks notebook that walks through the parts of Structured Streaming that matter in production: incremental ingestion, data quality, late data and safe writes. It is designed as a live demo, runs entirely on **serverless compute** and generates its own synthetic data.
 
 ## What it demonstrates
 
